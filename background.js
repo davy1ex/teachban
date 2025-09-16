@@ -1,0 +1,1 @@
+console.log("Расширение загружено с declarativeNetRequest");

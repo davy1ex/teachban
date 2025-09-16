@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Fish Blocker",
+  "version": "1.0",
+  "description": "Блокирует все сайты кроме разрешённого и показывает alert.html",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [{
+      "id": "ruleset_1",
+      "enabled": true,
+      "path": "rules.json"
+    }]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["alert.html", "fish.jpg"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
